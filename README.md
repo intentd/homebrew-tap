@@ -7,11 +7,13 @@ Homebrew formulas for [intentd](https://github.com/intentd)'s command-line tools
 | [`inrun`](https://github.com/intentd/inrun) | The runtime that separates reconciliation behaviour from the machinery that runs it |
 | [`inrun-console`](https://github.com/intentd/inrun) | Inrun's console (optional) |
 | [`jig`](https://github.com/intentd/jig) | Compose's simplicity, on the Kubernetes your app runs on |
+| [`once`](https://github.com/intentd/once) | Run it once, however many replicas start |
 
 ## Install
 
 ```bash
 brew install intentd/tap/jig
+brew install intentd/tap/once
 brew install intentd/tap/inrun
 brew install intentd/tap/inrun-console   # optional: Inrun's console
 ```
@@ -19,7 +21,7 @@ brew install intentd/tap/inrun-console   # optional: Inrun's console
 ## Upgrade
 
 ```bash
-brew update && brew upgrade jig inrun inrun-console
+brew update && brew upgrade jig once inrun inrun-console
 ```
 
 ## How this tap is updated
