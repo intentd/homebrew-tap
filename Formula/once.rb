@@ -7,22 +7,22 @@ class Once < Formula
   on_macos do
     on_arm do
       url "https://github.com/intentd/once/releases/download/v0.1.0/once_darwin_arm64.tar.gz"
-      sha256 "cf1542a7ff6af76708b56ba4cea940a7c6e90a94b37e55e467613aacdddcc19b"
+      sha256 "5aa3bcb66e9b4b783607c54f11bb53f23ea19e46262cd5482bffb931de964831"
     end
     on_intel do
       url "https://github.com/intentd/once/releases/download/v0.1.0/once_darwin_amd64.tar.gz"
-      sha256 "1324ae68039ad6f2d8338dfc68235c670997ea786a78bf60480289c3cc51a1e7"
+      sha256 "7116f3e7ef4460400a78dde04bde13b5d00558c2a57f35861c91cb2030cf379b"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/intentd/once/releases/download/v0.1.0/once_linux_arm64.tar.gz"
-      sha256 "be24e9011d0dcd0dade1b5a8a8f1f5802859da9e822a61989134e9d605176d01"
+      sha256 "7e3043bd92245b9c962473fb440ae0207e6aebe13726c9a18222dcb94ffbfe41"
     end
     on_intel do
       url "https://github.com/intentd/once/releases/download/v0.1.0/once_linux_amd64.tar.gz"
-      sha256 "6f39ed6e067cbee6776c21d979506fa03b9eb70314c72c4b59644bc150ed8893"
+      sha256 "5b7f33047ccb8fd1ce4474616d6ccdfe9db5d66a48e3d02aeb55de3e047fb3e6"
     end
   end
 
