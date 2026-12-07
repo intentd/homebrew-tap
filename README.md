@@ -8,12 +8,14 @@ Homebrew formulas for [intentd](https://github.com/intentd)'s command-line tools
 | [`inrun-console`](https://github.com/intentd/inrun) | Inrun's console (optional) |
 | [`jig`](https://github.com/intentd/jig) | Compose's simplicity, on the Kubernetes your app runs on |
 | [`once`](https://github.com/intentd/once) | Run it once, however many replicas start |
+| [`KOME`](https://github.com/intentd/kome) | Kubernetes Object Migration Engine: Alembic for Kubernetes objects |
 
 ## Install
 
 ```bash
 brew install intentd/tap/jig
 brew install intentd/tap/once
+brew install intentd/tap/kome
 brew install intentd/tap/inrun
 brew install intentd/tap/inrun-console   # optional: Inrun's console
 ```
