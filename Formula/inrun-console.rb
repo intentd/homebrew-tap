@@ -1,26 +1,26 @@
 class InrunConsole < Formula
   desc "Web-based Console for Inrun - visualize and manage your operators"
-  homepage "https://github.com/Intentd/inrun"
-  version "0.1.0"
+  homepage "https://github.com/intentd/inrun"
+  version "0.1.1"
   license "Apache 2.0"
   on_macos do
     on_arm do
-      url    "https://github.com/Intentd/inrun/releases/download/v0.1.0/inrun-console_darwin_arm64.tar.gz"
-      sha256 "cd2840f5d55bc6ae99ade7d997896d838ff86a3944d05b075c36c082d75169d1"
+      url    "https://github.com/intentd/inrun/releases/download/v0.1.1/inrun-console_darwin_arm64.tar.gz"
+      sha256 "634ab06a73a26e5c2da6033a886931a751b9b89c2cb4595d5f730c29078271ab"
     end
     on_intel do
-      url    "https://github.com/Intentd/inrun/releases/download/v0.1.0/inrun-console_darwin_amd64.tar.gz"
-      sha256 "eedd102084110b0fbec6c7ee7cab04ac6c5e12ba8a1cc77de201e11e3163f750"
+      url    "https://github.com/intentd/inrun/releases/download/v0.1.1/inrun-console_darwin_amd64.tar.gz"
+      sha256 "45e615e2d6b4b6b40992139ba6f92ee4942a9bfefbd0e3e1cfa283e9c525ec66"
     end
   end
   on_linux do
     on_arm do
-      url    "https://github.com/Intentd/inrun/releases/download/v0.1.0/inrun-console_linux_arm64.tar.gz"
-      sha256 "7a09309a5ee3fae99e07dd7ab42a804bd0525faf8981e599f7029220a5d22c3b"
+      url    "https://github.com/intentd/inrun/releases/download/v0.1.1/inrun-console_linux_arm64.tar.gz"
+      sha256 "06c468f30b4f9fcb98893690e0877d0c3a7a414de9d29ad71fe01bc511a2d346"
     end
     on_intel do
-      url    "https://github.com/Intentd/inrun/releases/download/v0.1.0/inrun-console_linux_amd64.tar.gz"
-      sha256 "0898909d437b87ce0ce4f6ec5e96176a9364c35e000c02a8ab177383d8ac5f64"
+      url    "https://github.com/intentd/inrun/releases/download/v0.1.1/inrun-console_linux_amd64.tar.gz"
+      sha256 "1c3c365d733bd0d565ba8447d7b5466bb786c07dbc613c5807cbb7e27125fc03"
     end
   end
   def install

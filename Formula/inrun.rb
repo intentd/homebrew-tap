@@ -1,26 +1,26 @@
 class Inrun < Formula
   desc "Declarative Runtime for Kubernetes Operators"
-  homepage "https://github.com/Intentd/inrun"
-  version "0.1.0"
+  homepage "https://github.com/intentd/inrun"
+  version "0.1.1"
   license "Apache 2.0"
   on_macos do
     on_arm do
-      url    "https://github.com/Intentd/inrun/releases/download/v0.1.0/inrun_darwin_arm64.tar.gz"
-      sha256 "6d9ea62d6db62f352043fe78cbc709d0b04dff0bb39cd79aa85c79d45b358570"
+      url    "https://github.com/intentd/inrun/releases/download/v0.1.1/inrun_darwin_arm64.tar.gz"
+      sha256 "8f21cd7e21c7714ad974b92f2a2540d34c4dd4618e7cf170415d823173f00f85"
     end
     on_intel do
-      url    "https://github.com/Intentd/inrun/releases/download/v0.1.0/inrun_darwin_amd64.tar.gz"
-      sha256 "5ae5f93827150488f4de244119ddaeca11120cf3b6c03a025cba22416cb51880"
+      url    "https://github.com/intentd/inrun/releases/download/v0.1.1/inrun_darwin_amd64.tar.gz"
+      sha256 "45927288d1b8b0572aa8dc148440a66957c873763d58495e10aaf4662426a3d5"
     end
   end
   on_linux do
     on_arm do
-      url    "https://github.com/Intentd/inrun/releases/download/v0.1.0/inrun_linux_arm64.tar.gz"
-      sha256 "865cf1d9d476806814d87c2e82549bb47aa8cf9635690aff1534723130d27301"
+      url    "https://github.com/intentd/inrun/releases/download/v0.1.1/inrun_linux_arm64.tar.gz"
+      sha256 "df8eb2d403593920e8643b55b5960142834d44e139363e90115eb9e4783bfdd5"
     end
     on_intel do
-      url    "https://github.com/Intentd/inrun/releases/download/v0.1.0/inrun_linux_amd64.tar.gz"
-      sha256 "5141fbd105bd6a287603cbc621487fa33612301daf16ce21d3ec3792fb195447"
+      url    "https://github.com/intentd/inrun/releases/download/v0.1.1/inrun_linux_amd64.tar.gz"
+      sha256 "8822033153eaa4492251c39a282d85914fdb1887fe37e02c57b395defb4373e1"
     end
   end
   def install
