@@ -6,21 +6,21 @@ class Kome < Formula
   on_macos do
     on_arm do
       url "https://github.com/intentd/kome/releases/download//kome_darwin_arm64.tar.gz"
-      sha256 "b37c8c83c47f9872402370e4a81779984ab3154b3311df994fe0be896878318e"
+      sha256 "fc6c07e26f36b479084eee4696fba614a6e0fc7210dee422f7445972b48a1c31"
     end
     on_intel do
       url "https://github.com/intentd/kome/releases/download//kome_darwin_amd64.tar.gz"
-      sha256 "5e40c43cf149d8f683ca47e5e2fc5d04c407c3d7b7d45de6e90ac15384f5afd7"
+      sha256 "a543e03b9d72773e77505448efbc5b95c454fa162fe47896f73fa05a628ae6a7"
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/intentd/kome/releases/download//kome_linux_arm64.tar.gz"
-      sha256 "d1f405151b5d21ceb8521b3a7cd7aa0be06b47ff83842a9518a7bbf3262099d0"
+      sha256 "39551e3f6204a242c153a93df6e98dfcc963851471f7e76cd5c2073365dd5887"
     end
     on_intel do
       url "https://github.com/intentd/kome/releases/download//kome_linux_amd64.tar.gz"
-      sha256 "18df07b777d76d0de25f17405504bfb1a94c81e1705a559e5d08207ef8e3a8c6"
+      sha256 "c6f147dbee39c3588892874af2b2add12e0d10c149463312a1921b3ab94f7715"
     end
   end
   def install
