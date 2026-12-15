@@ -9,6 +9,7 @@ Homebrew formulas for [intentd](https://github.com/intentd)'s command-line tools
 | [`jig`](https://github.com/intentd/jig) | Compose's simplicity, on the Kubernetes your app runs on |
 | [`once`](https://github.com/intentd/once) | Run it once, however many replicas start |
 | [`KOME`](https://github.com/intentd/kome) | Kubernetes Object Migration Engine: Alembic for Kubernetes objects |
+| [`waas`](https://github.com/intentd/waas) | Software delivery for GitOps that actually **lives in Git** |
 
 ## Install
 
@@ -17,7 +18,8 @@ brew install intentd/tap/jig
 brew install intentd/tap/once
 brew install intentd/tap/kome
 brew install intentd/tap/inrun
-brew install intentd/tap/inrun-console   # optional: Inrun's console
+brew install intentd/tap/inrun-console
+brew install intentd/tap/waas
 ```
 
 ## Upgrade

@@ -7,22 +7,22 @@ class Jig < Formula
   on_macos do
     on_arm do
       url "https://github.com/intentd/jig/releases/download/v0.2.1/jig_darwin_arm64.tar.gz"
-      sha256 "560443ed011cadc6b409ae8bd750eb3747c29769b6c9b9125c762f0016229a3e"
+      sha256 "c3f6b62b4212dc8e78aa974395619d0e577aaf81a076a85cf6b5936b7334469b"
     end
     on_intel do
       url "https://github.com/intentd/jig/releases/download/v0.2.1/jig_darwin_amd64.tar.gz"
-      sha256 "9bad1933378f31d2e74122e1e1b2bbcff87bea4a39c41ffe8ac9d126c8dc3f71"
+      sha256 "0e7b557e95aa49d2a8b9152c2966cff621d07caa0cf5884b50671347138b44e0"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/intentd/jig/releases/download/v0.2.1/jig_linux_arm64.tar.gz"
-      sha256 "220176ff5dfbfc03890a2249848b2362ae42346839bdd4101e367a76c0395701"
+      sha256 "2186f8ce6aba6827f148b2d9fb739064352b95e95552bdf8c3c3970ba5b625c5"
     end
     on_intel do
       url "https://github.com/intentd/jig/releases/download/v0.2.1/jig_linux_amd64.tar.gz"
-      sha256 "4e9abbd24b30e3208988115eb0b1c0991a97aabf43440e6038eb26ca136e0835"
+      sha256 "39539337befd526e9dd13366cd33f5820b44f1b5fec328c297a7fbf3e0769bcf"
     end
   end
 
