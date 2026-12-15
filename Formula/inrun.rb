@@ -6,21 +6,21 @@ class Inrun < Formula
   on_macos do
     on_arm do
       url    "https://github.com/intentd/inrun/releases/download/v0.2.0/inrun_darwin_arm64.tar.gz"
-      sha256 "52e524764683e019241bae3c77cd61487aec06955d21a6935c783a90215c0bb1"
+      sha256 "3272bac7d06aec398596b1a85cffb8c482eabbfb7d83a09879f13858b73dd824"
     end
     on_intel do
       url    "https://github.com/intentd/inrun/releases/download/v0.2.0/inrun_darwin_amd64.tar.gz"
-      sha256 "1112c9dd87dfa35fe802f8eee9bf38fb102e098a687827384834c64949c19779"
+      sha256 "23621eea774f9b6f699d6533f287c896d72beae89baf760009fd83e8f9c4d0d0"
     end
   end
   on_linux do
     on_arm do
       url    "https://github.com/intentd/inrun/releases/download/v0.2.0/inrun_linux_arm64.tar.gz"
-      sha256 "ef9d0deea740e0a761a3cb4f20383ee7a28776fd37cd32561943bf36cfad2f24"
+      sha256 "b4c36bacf21622af79699bf1491e49887c79792c49023db170dd004e01ea566c"
     end
     on_intel do
       url    "https://github.com/intentd/inrun/releases/download/v0.2.0/inrun_linux_amd64.tar.gz"
-      sha256 "5c7c073a90327efd007a0b24e64ed23086070f5701907437b189d5312a2e83a2"
+      sha256 "35ef0e76e0925e3fea79ac7d86eefb899e19612d9abb5e7c4751dc1d5ad02e4e"
     end
   end
   def install
