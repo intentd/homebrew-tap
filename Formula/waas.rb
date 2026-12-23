@@ -1,28 +1,28 @@
 class waas < Formula
   desc "Software delivery for GitOps, defined and recorded in Git."
   homepage "https://github.com/intentd/waas"
-  version "0.1.0"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/intentd/waas/releases/download/v0.1.0/waas_darwin_arm64"
-      sha256 "3b41a6af85297eeaefdd5028b61747c47d6922aad1cf87f3987e7c31799c5830"
+      url "https://github.com/intentd/waas/releases/download/v0.2.0/waas_darwin_arm64"
+      sha256 "9c09a4b27d28eb4e0d829f3893fb31cb187c8f70ddce542e58d8ec1c5b6ef6fd"
     end
     on_intel do
-      url "https://github.com/intentd/waas/releases/download/v0.1.0/waas_darwin_amd64"
-      sha256 "a9ff2b035b20bc5afe5939603eedba100302ed2b80c5b13c5dbacae5ecef4317"
+      url "https://github.com/intentd/waas/releases/download/v0.2.0/waas_darwin_amd64"
+      sha256 "38a2a68fb9a145209a0fcdfc74da0d2b3fa0ac14862eba44ee6385c5a5334672"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/intentd/waas/releases/download/v0.1.0/waas_linux_arm64"
-      sha256 "075fc823f0f87521829b77e8371f114648d96b0ae925900e7334488c79d42f96"
+      url "https://github.com/intentd/waas/releases/download/v0.2.0/waas_linux_arm64"
+      sha256 "dd20a2440ea4ef4d200dadd84d3d9b45634188b23e38efdb80c3220d7e8df133"
     end
     on_intel do
-      url "https://github.com/intentd/waas/releases/download/v0.1.0/waas_linux_amd64"
-      sha256 "8ad05b11ebd412435469c8dfdf47bce993185c732899a4c81ab28a21600d94b2"
+      url "https://github.com/intentd/waas/releases/download/v0.2.0/waas_linux_amd64"
+      sha256 "99442e65a4ea07e2f541765eb046e8651c80d67fc251137e283660b7b81c0220"
     end
   end
 
