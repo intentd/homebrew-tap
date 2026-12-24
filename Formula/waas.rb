@@ -7,22 +7,22 @@ class waas < Formula
   on_macos do
     on_arm do
       url "https://github.com/intentd/waas/releases/download/v0.2.0/waas_darwin_arm64"
-      sha256 "ac6c04ddfb4822dc54eeecd16ffc8934c4a4307f25fa0859611c15668e2d4964"
+      sha256 "5d0a6d6841a5c20e841c8aed61ca31bc236fca530c0b36d41280c524a3ea9d92"
     end
     on_intel do
       url "https://github.com/intentd/waas/releases/download/v0.2.0/waas_darwin_amd64"
-      sha256 "2a5a0b15574a2f8ff765c058d4a848024a95183631734a6cf4ab7d80914812f4"
+      sha256 "b318ac7056d0909339596fbbee1b9f8558bd26a6600c8947b2cf197a21349a7d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/intentd/waas/releases/download/v0.2.0/waas_linux_arm64"
-      sha256 "55e741f5880d9211b27785b451b333fe2d2e924d8cf38faa7c7c9f2110a56c5c"
+      sha256 "f8ceffbfc8f5675b607776302fa265b0d0b5be47d63575258b806fa230959848"
     end
     on_intel do
       url "https://github.com/intentd/waas/releases/download/v0.2.0/waas_linux_amd64"
-      sha256 "80c5154fdd95d42ff5766036f1d17dec6ac7130a2af3c46eaff0404d7166b248"
+      sha256 "149661a42b1976251c978337f26467c2d2b60161d800f33492b0c416848254fc"
     end
   end
 
