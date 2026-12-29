@@ -1,28 +1,28 @@
 class Once < Formula
   desc "Run it once, however many replicas start"
   homepage "https://github.com/intentd/once"
-  version "0.1.1"
+  version "0.1.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/intentd/once/releases/download/v0.1.1/once_darwin_arm64.tar.gz"
-      sha256 "24bb272970ee1042a04e191f422f339f7bcb805452801db7a52f954e7eda035a"
+      url "https://github.com/intentd/once/releases/download/v0.1.2/once_darwin_arm64.tar.gz"
+      sha256 "56bd53e3a846577433fff87fbf183a4ea85a23f2a57aabff39a93684f15a8568"
     end
     on_intel do
-      url "https://github.com/intentd/once/releases/download/v0.1.1/once_darwin_amd64.tar.gz"
-      sha256 "62289521dda9ae98424fc09e4a43e8ffb2d2d38f843299c01c0d92275aa0281f"
+      url "https://github.com/intentd/once/releases/download/v0.1.2/once_darwin_amd64.tar.gz"
+      sha256 "d65a97a3c0af361dbab309f27d041fc8d2f6537a0780e9ef0a391594013e9624"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/intentd/once/releases/download/v0.1.1/once_linux_arm64.tar.gz"
-      sha256 "69f8f8a0bc65d7593acabac9d22b20ad8c58da60d4a3299cbc0b12a3556c8c69"
+      url "https://github.com/intentd/once/releases/download/v0.1.2/once_linux_arm64.tar.gz"
+      sha256 "892d196eb159a9935c87f4c69dae3595661de3c6c3eb78798e763342b89797ed"
     end
     on_intel do
-      url "https://github.com/intentd/once/releases/download/v0.1.1/once_linux_amd64.tar.gz"
-      sha256 "a3561c89c31f94a0dd4d7d7746916d0af480e4896d45e555496f337286074ae2"
+      url "https://github.com/intentd/once/releases/download/v0.1.2/once_linux_amd64.tar.gz"
+      sha256 "87b6104b02360307dec9819797cd3cedc062174705f4567447199240075a74c2"
     end
   end
 
