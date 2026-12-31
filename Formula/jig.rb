@@ -1,28 +1,28 @@
 class Jig < Formula
   desc "Compose's simplicity, on the Kubernetes your app runs on"
   homepage "https://github.com/intentd/jig"
-  version "0.2.2"
+  version "0.2.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/intentd/jig/releases/download/v0.2.2/jig_darwin_arm64.tar.gz"
-      sha256 "4df8c8a6aa0ee7a8a57d1ccbccc40511256071c2bddc264d7125e058bc3872ab"
+      url "https://github.com/intentd/jig/releases/download/v0.2.3/jig_darwin_arm64.tar.gz"
+      sha256 "b3e1eb1d9779d5462b807ac8e1e685600f4ad1532b91f5bb834164ebebc3780b"
     end
     on_intel do
-      url "https://github.com/intentd/jig/releases/download/v0.2.2/jig_darwin_amd64.tar.gz"
-      sha256 "adfbc9a1a5780ef8da025908a2887fa817220a2a9a5767afe522cb14fd8249f5"
+      url "https://github.com/intentd/jig/releases/download/v0.2.3/jig_darwin_amd64.tar.gz"
+      sha256 "064513620059eed3ca897fee1728ff9bafc26f6b9504b65bcdb9b96abc2471a5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/intentd/jig/releases/download/v0.2.2/jig_linux_arm64.tar.gz"
-      sha256 "6867baaf228c97b00d08beeff51f6847fe189cf982d7eb077abbb96621926fee"
+      url "https://github.com/intentd/jig/releases/download/v0.2.3/jig_linux_arm64.tar.gz"
+      sha256 "75e9235929c8014fb5711b644e183c8cc2530a84ce596dab62a1eb55681e67d1"
     end
     on_intel do
-      url "https://github.com/intentd/jig/releases/download/v0.2.2/jig_linux_amd64.tar.gz"
-      sha256 "277d27e55d98022a2559b0e5490189c99ee9975734ae299c7392d54002283c08"
+      url "https://github.com/intentd/jig/releases/download/v0.2.3/jig_linux_amd64.tar.gz"
+      sha256 "eaa48d06bb7a6f142da0d907058ebb4dcccca3ebfe03a9f0a9bb577d9c2bad6c"
     end
   end
 
